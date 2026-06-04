@@ -1,0 +1,33 @@
+name: frontend
+description: "VAULT App - Keep your private chats and credentials safe"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.12.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.4.0
+  flutter_svg: ^2.1.0
+  file_picker: ^11.0.2
+  google_fonts: ^6.1.0
+  animated_splash_screen: ^1.3.0
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
+  fonts:
+    - family: HoboBT
+      fonts:
+        - asset: assets/fonts/HoboBT.ttf

@@ -1,0 +1,6 @@
+Applying patches to:
+- lib/core/constants/app_assets.dart (point vaultLogo to assets/icons)
+- lib/features/splash/presentation/pages/splash_screen.dart (use HoboBT for app name)
+- lib/features/welcome/presentation/pages/welcome_screen.dart (use Montserrat and Inter; style VAULT with HoboBT)
+
+Will run `flutter analyze` after edits.
